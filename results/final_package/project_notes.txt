@@ -1,0 +1,16 @@
+SVD-BASED ROBOT SENSOR/DATA COMPRESSION
+
+Programming environment: MATLAB
+Sensor: Simulated 2D LiDAR
+Number of scans: 200
+Measurements per scan: 360
+Original matrix: 200 x 360
+Selected rank: 20
+Retained energy: 98.0403 percent
+Reconstruction RMSE: 0.420788 m
+Relative Frobenius error: 13.9990 percent
+Compression ratio: 6.4171 to 1
+Storage reduction: 84.42 percent
+
+Note: The dataset contains ideal geometric simulation measurements.
+No physical LiDAR hardware or real-world measurements were used.
